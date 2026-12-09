@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jiahua Huang | Photography</title>
+  <meta name="description" content="photography portfolio by Jiahua Huang.">
+  <link rel="icon" href="images/favicon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Main">
+        <a href="index.html" class="logo">
+            <img src="images/logo.svg" alt="Jiahua Huang Logo" height="45">
+        </a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero-fullscreen">
+      <img class="hero-bg" src="images/hero-bg.jpg" alt="" width="1920" height="1080" fetchpriority="high">
+      <div class="hero-content">
+        <h1>Jiahua Huang</h1>
+        <p>Landscape photography hobbyist</p>
+      </div>
+
+      <a href="#featured-work" class="scroll-down" aria-label="Scroll down">
+        <span class="mouse">
+          <span class="wheel"></span>
+        </span>
+      </a>
+    </section>
+
+    <section id="featured-work" class="featured" aria-labelledby="featured-heading">
+      <h2 class="section-title" id="featured-heading">Featured Work</h2>
+      <div class="featured-grid">
+
+        <a href="gallery.html" class="featured-item">
+          <figure>
+            <div class="featured-img">
+              <img src="images/featured/photo-1.jpg" alt="Alpine lake at sunrise with mist" width="1200" height="800" loading="lazy">
+            </div>
+            <figcaption>Alpine lake at sunrise</figcaption>
+          </figure>
+        </a>
+
+        <a href="gallery.html" class="featured-item">
+          <figure>
+            <div class="featured-img">
+              <img src="images/featured/photo-2.jpg" alt="DESCRIBE PHOTO 2" width="1200" height="800" loading="lazy">
+            </div>
+            <figcaption>Caption for photo 2</figcaption>
+          </figure>
+        </a>
+
+        <a href="gallery.html" class="featured-item">
+          <figure>
+            <div class="featured-img">
+              <img src="images/featured/photo-3.jpg" alt="DESCRIBE PHOTO 3" width="1200" height="800" loading="lazy">
+            </div>
+            <figcaption>Caption for photo 3</figcaption>
+          </figure>
+        </a>
+      </div>
+
+      <p class="view-all"><a href="gallery.html">View full gallery</a></p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Jiahua Huang. All rights reserved.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
