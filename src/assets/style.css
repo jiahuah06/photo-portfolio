@@ -89,7 +89,7 @@ button:focus-visible {
   width: 100%;
   max-width: var(--max-width);
   margin: 0 auto;
-  padding: 0 var(--gutter) 5rem;
+  padding: 0 var(--gutter) 8rem;
   text-align: left;
 }
 
@@ -103,14 +103,13 @@ button:focus-visible {
 }
 
 .hero-content p {
-  margin-top: 1rem;
-  font-size: clamp(0.9rem, 2vw, 1.2rem);
+  margin-top: 0.25rem;
+  font-size: clamp(0.75rem, 1.4vw, 0.95rem);
   letter-spacing: 0.15em;
   text-transform: uppercase;
   color: var(--white);
   text-shadow: 0 2px 5px rgba(0, 0, 0, 0.6);
 }
-
 .site-header {
   position: sticky;                    
   top: 0;
