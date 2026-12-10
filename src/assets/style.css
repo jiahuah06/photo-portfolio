@@ -3,12 +3,13 @@
   --text: #f2f2f2;
   --muted: #a0a0a8;
   --accent: #d8b46a;
-  --max-width: 1200px;
+  --max-width: 1500px;
   --white: #ffffff;
   --border: #232327;
   --surface: #1a1a1d;
   --logo-h: 45px;
   --header-h: calc(var(--logo-h) + 3rem + 1px);
+  --gutter: 1rem;
 }
 
 * { 
@@ -88,12 +89,12 @@ button:focus-visible {
   width: 100%;
   max-width: var(--max-width);
   margin: 0 auto;
-  padding: 0 1.5rem 3rem;
+  padding: 0 var(--gutter) 5rem;
   text-align: left;
 }
 
 .hero-content h1 {
-  font-size: clamp(2.5rem, 6vw, 5rem);
+  font-size: clamp(2.5rem, 6vw, 6rem);
   font-weight: 300;
   letter-spacing: 0.05em;
   text-transform: uppercase;
@@ -126,7 +127,7 @@ button:focus-visible {
   align-items: center;
   max-width: var(--max-width);
   margin: 0 auto;
-  padding: 1.5rem;
+  padding: 1.5rem var(--gutter);
 }
 
 .logo {
@@ -182,7 +183,7 @@ button:focus-visible {
 .featured {
   max-width: var(--max-width);
   margin: 0 auto;
-  padding: 4rem 1.5rem 6rem;
+  padding: 4rem var(--gutter) 6rem;
   scroll-margin-top: var(--header-h);
 }
 
@@ -263,7 +264,7 @@ button:focus-visible {
 
 .site-footer {
   border-top: 1px solid var(--border);
-  padding: 2rem 1.5rem;
+  padding: 2rem var(--gutter);
   text-align: center;
   color: var(--muted);
   font-size: 0.85rem;
