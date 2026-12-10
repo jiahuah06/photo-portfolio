@@ -15,10 +15,6 @@ const featured = [
       <h1>Jiahua Huang</h1>
       <p>Landscape photography hobbyist</p>
     </div>
-
-    <RouterLink :to="{ hash: '#featured-work' }" class="scroll-down" aria-label="Scroll down">
-      <span class="mouse"><span class="wheel"></span></span>
-    </RouterLink>
   </section>
 
   <section id="featured-work" class="featured" aria-labelledby="featured-heading">

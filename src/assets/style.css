@@ -170,24 +170,6 @@ button:focus-visible {
   position: relative;
 }
 
-.wheel {
-  display: block;
-  width: 4px;
-  height: 8px;
-  background: var(--white);
-  border-radius: 2px;
-  position: absolute;
-  top: 6px;
-  left: 50%;
-  transform: translateX(-50%);
-  animation: scroll-wheel 1.5s infinite;
-}
-
-@keyframes scroll-wheel {
-  0% { top: 6px; opacity: 1; }
-  100% { top: 20px; opacity: 0; }
-}
-
 .featured {
   max-width: var(--max-width);
   margin: 0 auto;
