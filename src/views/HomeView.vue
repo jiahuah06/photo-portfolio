@@ -2,9 +2,9 @@
 import { RouterLink } from 'vue-router'
 
 const featured = [
-  { src: '/images/featured/photo-1.jpg', alt: 'Alpine lake at sunrise with mist', title: 'Alpine lake at sunrise' },
-  { src: '/images/featured/photo-2.jpg', alt: 'Describe photo 2', title: 'Title for photo 2' },
-  { src: '/images/featured/photo-3.jpg', alt: 'Describe photo 3', title: 'Title for photo 3' },
+  { src: '/images/featured/photo-1.jpg', alt: 'Hooker Lake Sunset', title: 'Hooker Lake Sunset' },
+  { src: '/images/featured/photo-2.jpg', alt: 'Cathedral Cove Sunset', title: 'Cathedral Cove Sunset' },
+  { src: '/images/featured/photo-3.jpg', alt: 'Wanaka Tree Sunrise', title: 'Wanaka Tree Sunrise' },
 ]
 </script>
 
