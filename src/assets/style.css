@@ -89,7 +89,7 @@ button:focus-visible {
   width: 100%;
   max-width: var(--max-width);
   margin: 0 auto;
-  padding: 0 var(--gutter) 10rem;
+  padding: 0 var(--gutter) 8rem;
   text-align: left;
 }
 
